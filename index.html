@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام تحليل عقود الاعتماد الأكاديمي</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-placeholder"></div>
+                    <div class="header-text">
+                        <h1>نظام تحليل عقود الاعتماد الأكاديمي</h1>
+                        <p>المركز الوطني للتقويم والاعتماد الأكاديمي</p>
+                    </div>
+                </div>
+                <div class="header-stats">
+                    <div class="stat-box">
+                        <span class="stat-number">445</span>
+                        <span class="stat-label">عقد تحت الإجراء</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-tabs">
+                <li class="nav-tab active" data-tab="overview">نظرة عامة</li>
+                <li class="nav-tab" data-tab="contracts-status">حالة العقود</li>
+                <li class="nav-tab" data-tab="universities">تفاصيل الجامعات</li>
+                <li class="nav-tab" data-tab="specializations">التخصصات</li>
+                <li class="nav-tab" data-tab="contracts-dates">العقود بالتواريخ</li>
+                <li class="nav-tab" data-tab="expiry">العقود حسب الانتهاء</li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- Overview Tab -->
+            <div class="tab-content active" id="overview">
+                <h2 class="section-title">نظرة عامة على العقود</h2>
+                
+                <!-- Summary Cards -->
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <h3>توزيع العقود حسب الإدارات</h3>
+                        <div class="departments-list">
+                            <div class="dept-item">
+                                <span class="dept-name">إدارة برامج العلوم الإنسانية والتربوية</span>
+                                <span class="dept-count">171 عقد</span>
+                            </div>
+                            <div class="dept-item">
+                                <span class="dept-name">إدارة برامج العلوم الهندسية وعلوم الحاسب</span>
+                                <span class="dept-count">109 عقد</span>
+                            </div>
+                            <div class="dept-item">
+                                <span class="dept-name">إدارة برامج العلوم الصحية</span>
+                                <span class="dept-count">85 عقد</span>
+                            </div>
+                            <div class="dept-item">
+                                <span class="dept-name">إدارة برامج العلوم الإسلامية والعربية</span>
+                                <span class="dept-count">46 عقد</span>
+                            </div>
+                            <div class="dept-item">
+                                <span class="dept-name">إدارة برامج التخصصات العلمية</span>
+                                <span class="dept-count">34 عقد</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>توزيع العقود حسب الدرجة العلمية</h3>
+                        <div class="degree-stats">
+                            <div class="degree-item">
+                                <span class="degree-label">بكالوريوس</span>
+                                <span class="degree-count">270 عقد</span>
+                            </div>
+                            <div class="degree-item">
+                                <span class="degree-label">ماجستير</span>
+                                <span class="degree-count">150 عقد</span>
+                            </div>
+                            <div class="degree-item">
+                                <span class="degree-label">دكتوراه</span>
+                                <span class="degree-count">18 عقد</span>
+                            </div>
+                            <div class="degree-item">
+                                <span class="degree-label">دبلوم</span>
+                                <span class="degree-count">7 عقد</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <h3>أبرز الإحصائيات</h3>
+                        <div class="key-stats">
+                            <div class="stat-item">
+                                <span class="stat-icon">🏛️</span>
+                                <span class="stat-text">عدد الجامعات: 37 جامعة</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-icon">📚</span>
+                                <span class="stat-text">عدد التخصصات: 250+ تخصص</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-icon">📊</span>
+                                <span class="stat-text">نسبة الإنجاز: 5% - 90%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contracts Status Tab -->
+            <div class="tab-content" id="contracts-status">
+                <h2 class="section-title">حالة العقود وتواريخ الزيارات</h2>
+                
+                <div class="filter-section">
+                    <input type="text" id="statusSearch" placeholder="بحث في حالة العقود..." class="search-input">
+                    <select id="progressFilter" class="filter-select">
+                        <option value="all">كل النسب</option>
+                        <option value="0">0%</option>
+                        <option value="5">5% - اللقاء التعريفي</option>
+                        <option value="30">30% - دراسة الوثائق</option>
+                        <option value="40">40% - زيارة التحقق</option>
+                        <option value="90">90% - زيارة فريق المراجعة</option>
+                    </select>
+                </div>
+
+                <div class="table-container">
+                    <table class="data-table" id="statusTable">
+                        <thead>
+                            <tr>
+                                <th>البرنامج</th>
+                                <th>الجامعة</th>
+                                <th>الدرجة</th>
+                                <th>نسبة الإنجاز</th>
+                                <th>تاريخ استلام الوثائق</th>
+                                <th>التاريخ المجدول للزيارة</th>
+                                <th>الإدارة المختصة</th>
+                            </tr>
+                        </thead>
+                        <tbody id="statusTableBody">
+                            <!-- Data will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Universities Tab -->
+            <div class="tab-content" id="universities">
+                <h2 class="section-title">تفاصيل الجامعات</h2>
+                
+                <div class="filter-section">
+                    <input type="text" id="universitySearch" placeholder="بحث عن جامعة..." class="search-input">
+                    <select id="universitySort" class="filter-select">
+                        <option value="count">حسب عدد العقود</option>
+                        <option value="name">حسب الاسم</option>
+                    </select>
+                </div>
+
+                <div class="universities-grid" id="universitiesGrid">
+                    <!-- University cards will be populated by JavaScript -->
+                </div>
+
+                <!-- University Details Modal -->
+                <div id="universityModal" class="modal">
+                    <div class="modal-content">
+                        <span class="close-modal">&times;</span>
+                        <div id="universityDetails"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specializations Tab -->
+            <div class="tab-content" id="specializations">
+                <h2 class="section-title">التخصصات</h2>
+                
+                <div class="specializations-container">
+                    <div class="spec-category">
+                        <h3 class="spec-category-title" data-category="engineering">التخصصات الهندسية وعلوم الحاسب</h3>
+                        <div class="spec-list" id="engineering-specs"></div>
+                    </div>
+
+                    <div class="spec-category">
+                        <h3 class="spec-category-title" data-category="health">التخصصات الصحية</h3>
+                        <div class="spec-list" id="health-specs"></div>
+                    </div>
+
+                    <div class="spec-category">
+                        <h3 class="spec-category-title" data-category="humanities">العلوم الإنسانية والتربوية</h3>
+                        <div class="spec-list" id="humanities-specs"></div>
+                    </div>
+
+                    <div class="spec-category">
+                        <h3 class="spec-category-title" data-category="islamic">العلوم الإسلامية والعربية</h3>
+                        <div class="spec-list" id="islamic-specs"></div>
+                    </div>
+
+                    <div class="spec-category">
+                        <h3 class="spec-category-title" data-category="science">التخصصات العلمية</h3>
+                        <div class="spec-list" id="science-specs"></div>
+                    </div>
+                </div>
+
+                <!-- Specialization Details Modal -->
+                <div id="specModal" class="modal">
+                    <div class="modal-content">
+                        <span class="close-modal">&times;</span>
+                        <div id="specDetails"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contracts by Dates Tab -->
+            <div class="tab-content" id="contracts-dates">
+                <h2 class="section-title">العقود بالتواريخ</h2>
+                
+                <div class="date-filter-section">
+                    <div class="date-inputs">
+                        <div class="date-group">
+                            <label>البحث بالتاريخ:</label>
+                            <input type="date" id="searchDate" class="date-input">
+                            <button id="searchDateBtn" class="btn-primary">بحث</button>
+                        </div>
+                        <div class="date-group">
+                            <label>نوع التاريخ:</label>
+                            <select id="dateType" class="filter-select">
+                                <option value="start">تاريخ بداية العقد</option>
+                                <option value="end">تاريخ انتهاء العقد</option>
+                                <option value="visit">تاريخ الزيارة المجدول</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="dateSearchResults" class="search-results"></div>
+
+                <div class="timeline-section">
+                    <h3>الجدول الزمني للعقود</h3>
+                    <div id="contractsTimeline" class="timeline-container"></div>
+                </div>
+            </div>
+
+            <!-- Expiry Tab -->
+            <div class="tab-content" id="expiry">
+                <h2 class="section-title">العقود حسب تاريخ الانتهاء</h2>
+                
+                <div class="expiry-grid">
+                    <div class="expiry-section">
+                        <h3 class="expiry-title danger">منتهية أو قريبة من الانتهاء (قبل نهاية 2024)</h3>
+                        <div id="expiry-2024" class="contracts-list"></div>
+                    </div>
+
+                    <div class="expiry-section">
+                        <h3 class="expiry-title warning">تنتهي في النصف الأول 2025 (يناير - يونيو)</h3>
+                        <div id="expiry-h1-2025" class="contracts-list"></div>
+                    </div>
+
+                    <div class="expiry-section">
+                        <h3 class="expiry-title info">تنتهي في النصف الثاني 2025 (يوليو - ديسمبر)</h3>
+                        <div id="expiry-h2-2025" class="contracts-list"></div>
+                    </div>
+
+                    <div class="expiry-section">
+                        <h3 class="expiry-title success">تنتهي في 2026 وما بعد</h3>
+                        <div id="expiry-2026" class="contracts-list"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 المركز الوطني للتقويم والاعتماد الأكاديمي - جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
